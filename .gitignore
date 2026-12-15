@@ -1,0 +1,9 @@
+# ROM images are copyrighted, do not commit them
+python/bios/*
+python/roms/*
+!python/bios/.gitkeep
+!python/roms/.gitkeep
+binaries/
+python/saves/
+__pycache__/
+*.pyc
